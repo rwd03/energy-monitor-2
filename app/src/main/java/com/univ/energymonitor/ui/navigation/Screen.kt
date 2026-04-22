@@ -10,5 +10,10 @@ sealed interface Screen {
     object SurveyStep4 : Screen
     object SurveyStep5 : Screen
     object SurveyStep6 : Screen
-    object Results : Screen
+    data class Results(val householdId: Int) : Screen
+    data class HouseholdSurvey(val householdId: Int) : Screen
+    data class ElectricalSystems(val householdId: Int) : Screen
+    data class HvacAnalysis(val householdId: Int) : Screen
+    data class Co2KpiReports(val householdId: Int) : Screen
+    data class Optimization(val householdId: Int) : Screen
 }

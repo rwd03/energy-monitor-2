@@ -68,6 +68,8 @@ private val ApplianceColor = Color(0xFF9C27B0)
 fun ResultsScreen(
     report: EnergyReport,
     houseName: String = "Household",
+    recommendationSummary: String = "",
+    recommendationDetails: String = "",
     onBackToDashboard: () -> Unit
 ) {
     Scaffold(
